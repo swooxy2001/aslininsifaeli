@@ -4,8 +4,7 @@
   "description": "Aslının Şifa Eli - Astroloji, Access Bars, Biyonerji",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "build": "node server.js"
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
@@ -13,10 +12,9 @@
   "type": "commonjs",
   "dependencies": {
     "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.11.1",
     "ejs": "^6.0.1",
     "express": "^5.2.1",
-    "express-rate-limit": "^7.5.0",
-    "express-session": "^1.19.0",
-    "pg": "^8.13.3"
+    "express-session": "^1.19.0"
   }
 }
